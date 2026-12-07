@@ -1,0 +1,970 @@
+{
+ "block": 77861937,
+ "method": "local TAP-02 evaluator vs eth_call eval(id,inputs) via Multicall3 at the snapshot block; 2 random input vectors per circuit; REF-free, LATCH-free circuits stratified by gateCount",
+ "circuits": 40,
+ "vectors": 80,
+ "passed": 40,
+ "failed": 0,
+ "results": [
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 458,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 1,
+   "vectors": [
+    {
+     "inputs": "f3",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "5b",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0xc87e52ee14a51b6ec9ddcb23a9c0aaf498515123",
+   "id": 2,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "78",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "f1",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x60918c204f3c94630d3d793738fc36293c8405d6",
+   "id": 130,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "db",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "f6",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x60918c204f3c94630d3d793738fc36293c8405d6",
+   "id": 377,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "ac",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "bb",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x60918c204f3c94630d3d793738fc36293c8405d6",
+   "id": 471,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "72",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "96",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x60918c204f3c94630d3d793738fc36293c8405d6",
+   "id": 748,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "88",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "95",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x7f2d3131a76d9aefb49f44657da6e1acac334687",
+   "id": 2,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "12",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "6e",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+   "id": 879,
+   "nIn": 4,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "cc",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "5c",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 1213,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "64",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "af",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 2356,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "52",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "c9",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 6118,
+   "nIn": 1,
+   "nOut": 1,
+   "gateCount": 3,
+   "vectors": [
+    {
+     "inputs": "09",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "17",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 867,
+   "nIn": 2,
+   "nOut": 2,
+   "gateCount": 4,
+   "vectors": [
+    {
+     "inputs": "7f",
+     "local": "02",
+     "onchain": "02",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "bf",
+     "local": "02",
+     "onchain": "02",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 6744,
+   "nIn": 2,
+   "nOut": 2,
+   "gateCount": 5,
+   "vectors": [
+    {
+     "inputs": "6e",
+     "local": "03",
+     "onchain": "03",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "3b",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 6755,
+   "nIn": 4,
+   "nOut": 4,
+   "gateCount": 8,
+   "vectors": [
+    {
+     "inputs": "0e",
+     "local": "07",
+     "onchain": "07",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "2f",
+     "local": "0f",
+     "onchain": "0f",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 4559,
+   "nIn": 4,
+   "nOut": 8,
+   "gateCount": 12,
+   "vectors": [
+    {
+     "inputs": "b7",
+     "local": "3e",
+     "onchain": "3e",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "d0",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 871,
+   "nIn": 4,
+   "nOut": 1,
+   "gateCount": 19,
+   "vectors": [
+    {
+     "inputs": "65",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "07",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 3846,
+   "nIn": 4,
+   "nOut": 4,
+   "gateCount": 20,
+   "vectors": [
+    {
+     "inputs": "b9",
+     "local": "0d",
+     "onchain": "0d",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "24",
+     "local": "06",
+     "onchain": "06",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 4010,
+   "nIn": 4,
+   "nOut": 4,
+   "gateCount": 20,
+   "vectors": [
+    {
+     "inputs": "3c",
+     "local": "0a",
+     "onchain": "0a",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "c0",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 4124,
+   "nIn": 4,
+   "nOut": 4,
+   "gateCount": 20,
+   "vectors": [
+    {
+     "inputs": "c3",
+     "local": "02",
+     "onchain": "02",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "0d",
+     "local": "0b",
+     "onchain": "0b",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 4642,
+   "nIn": 4,
+   "nOut": 4,
+   "gateCount": 20,
+   "vectors": [
+    {
+     "inputs": "bb",
+     "local": "0e",
+     "onchain": "0e",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "c9",
+     "local": "0d",
+     "onchain": "0d",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 4838,
+   "nIn": 4,
+   "nOut": 4,
+   "gateCount": 20,
+   "vectors": [
+    {
+     "inputs": "91",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "7f",
+     "local": "08",
+     "onchain": "08",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 5183,
+   "nIn": 4,
+   "nOut": 4,
+   "gateCount": 20,
+   "vectors": [
+    {
+     "inputs": "3f",
+     "local": "08",
+     "onchain": "08",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "f2",
+     "local": "03",
+     "onchain": "03",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 3409,
+   "nIn": 4,
+   "nOut": 4,
+   "gateCount": 24,
+   "vectors": [
+    {
+     "inputs": "b0",
+     "local": "0f",
+     "onchain": "0f",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "69",
+     "local": "08",
+     "onchain": "08",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x804f00c9fdecbf32c38a73d6b304617d292dce0f",
+   "id": 31,
+   "nIn": 6,
+   "nOut": 5,
+   "gateCount": 28,
+   "vectors": [
+    {
+     "inputs": "d6",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "b4",
+     "local": "04",
+     "onchain": "04",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x9fcbe4974c761d361d36cee6734e381843a072bc",
+   "id": 3,
+   "nIn": 5,
+   "nOut": 32,
+   "gateCount": 36,
+   "vectors": [
+    {
+     "inputs": "6a",
+     "local": "f0f0f0f0",
+     "onchain": "f0f0f0f0",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "36",
+     "local": "0f0f0f0f",
+     "onchain": "0f0f0f0f",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0xf5c2bca1f38c6861f6d1303c0cbe840671ae4298",
+   "id": 127,
+   "nIn": 888,
+   "nOut": 16,
+   "gateCount": 50,
+   "vectors": [
+    {
+     "inputs": "c874658f825e613e06f2167d3ceb9c213f88ec5d75ffbfaf0c049f9448e4ecd47c5baa575e2d79f67ec8de2dd1bc02aab1f31f23ed14cebb82aea2a188ff15c517537df99c7563355eb3e4320c44a576e953cb21d9ca85cb0ee898fa06075b08945ed68cb90f12cfd929bb2ee7e819",
+     "local": "3700",
+     "onchain": "3700",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "3fee56a9b638db2473990926a2101c91cf9acf23f0abdb5a399de17477bec8efa6d61c6378af4075d3c86952c7254948f88236b1f3e61a9a6e940cf4772c33fde2b3dc0acaf9e7d6a0e7f1ffbd55c13781d046d3d722d326b2699a86a30bec9547999c17b79b7d94a2da7cbae6aa9c",
+     "local": "3700",
+     "onchain": "3700",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 6514,
+   "nIn": 9,
+   "nOut": 5,
+   "gateCount": 57,
+   "vectors": [
+    {
+     "inputs": "c8ae",
+     "local": "1c",
+     "onchain": "1c",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "afe1",
+     "local": "04",
+     "onchain": "04",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0xcabdaed385af4b6a87a49ceb91d59d2d720fbd86",
+   "id": 6,
+   "nIn": 8,
+   "nOut": 3,
+   "gateCount": 63,
+   "vectors": [
+    {
+     "inputs": "19",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "c1",
+     "local": "04",
+     "onchain": "04",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 6847,
+   "nIn": 9,
+   "nOut": 5,
+   "gateCount": 66,
+   "vectors": [
+    {
+     "inputs": "9cf7",
+     "local": "16",
+     "onchain": "16",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "244e",
+     "local": "06",
+     "onchain": "06",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 7044,
+   "nIn": 9,
+   "nOut": 5,
+   "gateCount": 66,
+   "vectors": [
+    {
+     "inputs": "9c07",
+     "local": "16",
+     "onchain": "16",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "d459",
+     "local": "12",
+     "onchain": "12",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 852,
+   "nIn": 10,
+   "nOut": 5,
+   "gateCount": 82,
+   "vectors": [
+    {
+     "inputs": "12f9",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "dd30",
+     "local": "1a",
+     "onchain": "1a",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+   "id": 990,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 100,
+   "vectors": [
+    {
+     "inputs": "84",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "5b",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+   "id": 2142,
+   "nIn": 8,
+   "nOut": 4,
+   "gateCount": 115,
+   "vectors": [
+    {
+     "inputs": "38",
+     "local": "0b",
+     "onchain": "0b",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "a2",
+     "local": "09",
+     "onchain": "09",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0xc4deb74e3c71ab9fc8f7f1c7ca6a99fdee7fa89e",
+   "id": 5,
+   "nIn": 10,
+   "nOut": 5,
+   "gateCount": 137,
+   "vectors": [
+    {
+     "inputs": "f69d",
+     "local": "0f",
+     "onchain": "0f",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "7f43",
+     "local": "16",
+     "onchain": "16",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+   "id": 838,
+   "nIn": 17,
+   "nOut": 9,
+   "gateCount": 140,
+   "vectors": [
+    {
+     "inputs": "fc8b1c",
+     "local": "8701",
+     "onchain": "8701",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "065c89",
+     "local": "6300",
+     "onchain": "6300",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0xf092536188914c02e02256543d1d37e13be56a19",
+   "id": 7,
+   "nIn": 8,
+   "nOut": 8,
+   "gateCount": 194,
+   "vectors": [
+    {
+     "inputs": "0f",
+     "local": "ed",
+     "onchain": "ed",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "a1",
+     "local": "86",
+     "onchain": "86",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+   "id": 360,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 297,
+   "vectors": [
+    {
+     "inputs": "47",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "b5",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+   "id": 712,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 600,
+   "vectors": [
+    {
+     "inputs": "d7",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "d7",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0xb27ad3be6a2ac4bf9d1f50f98a31e1b49a51a7c0",
+   "id": 2,
+   "nIn": 16,
+   "nOut": 16,
+   "gateCount": 652,
+   "vectors": [
+    {
+     "inputs": "aecc",
+     "local": "a88a",
+     "onchain": "a88a",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "846d",
+     "local": "3438",
+     "onchain": "3438",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+   "id": 682,
+   "nIn": 2,
+   "nOut": 1,
+   "gateCount": 5134,
+   "vectors": [
+    {
+     "inputs": "e5",
+     "local": "00",
+     "onchain": "00",
+     "onchainError": null,
+     "match": true
+    },
+    {
+     "inputs": "ca",
+     "local": "01",
+     "onchain": "01",
+     "onchainError": null,
+     "match": true
+    }
+   ],
+   "pass": true
+  }
+ ]
+}

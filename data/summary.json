@@ -1,0 +1,88 @@
+{
+ "block": 77861937,
+ "blockTimestamp": 1796630973,
+ "processors": 495,
+ "processorsWithCircuits": 264,
+ "circuits": 12298,
+ "owners": 1355,
+ "decoded": 12298,
+ "truthTableFingerprints": 8101,
+ "distinctFingerprints": 1662,
+ "families": 256,
+ "nonPrimitiveFamilies": 226,
+ "circuitsInFamilies": 10892,
+ "shareInFamilies": 0.8857,
+ "uniqueCircuits": 1406,
+ "largestFamily": {
+  "familyId": "F0001",
+  "size": 2176,
+  "gateCountMin": 1,
+  "processors": 75,
+  "owners": 311
+ },
+ "refEdges": 398,
+ "circuitsUsingRef": 337,
+ "circuitsReferenced": 89,
+ "maxRefDepth": 3,
+ "missingRefTargets": [],
+ "mostUsed": [
+  {
+   "circuit": "0xf044d395c91e77459e6b2155015e14f0dd9b349f:102",
+   "usedBy": 228
+  },
+  {
+   "circuit": "0x69f663931209096037474d7c20402232e5c762ca:1",
+   "usedBy": 32
+  },
+  {
+   "circuit": "0xb00e17789f905234f1890c22e6c01015c10d2f54:5",
+   "usedBy": 9
+  },
+  {
+   "circuit": "0xb00e17789f905234f1890c22e6c01015c10d2f54:4",
+   "usedBy": 8
+  },
+  {
+   "circuit": "0xb00e17789f905234f1890c22e6c01015c10d2f54:1",
+   "usedBy": 6
+  },
+  {
+   "circuit": "0xb00e17789f905234f1890c22e6c01015c10d2f54:3",
+   "usedBy": 6
+  },
+  {
+   "circuit": "0x839bdd6fa7a66416a609a735e11de5411b98574e:105",
+   "usedBy": 4
+  },
+  {
+   "circuit": "0xd47c1a47d809438d66fd472cd2a30392ace4e581:2",
+   "usedBy": 4
+  },
+  {
+   "circuit": "0xd47c1a47d809438d66fd472cd2a30392ace4e581:1",
+   "usedBy": 4
+  },
+  {
+   "circuit": "0xd47c1a47d809438d66fd472cd2a30392ace4e581:3",
+   "usedBy": 4
+  }
+ ],
+ "flags": {
+  "commonPrimitive": 3330,
+  "earliestInstance": 40,
+  "unusedInputs": 898,
+  "constantOutput": 60
+ },
+ "earliestLookups": {
+  "families": 40,
+  "withEarliest": 40,
+  "processorErrors": {}
+ },
+ "conformance": {
+  "circuits": 40,
+  "vectors": 80,
+  "passed": 40,
+  "failed": 0
+ },
+ "runtimeSeconds": 307.5
+}
