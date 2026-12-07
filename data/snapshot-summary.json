@@ -1,0 +1,28 @@
+{
+ "chainId": 196,
+ "block": 77861937,
+ "blockTimestamp": 1796630973,
+ "factory": "0x1f09DAeFA827f02CBb40967cc91b259763760761",
+ "cpuCountAtBlock": 495,
+ "processors": 495,
+ "processorsWithCircuits": 264,
+ "circuitsExpected_sumNextIdMinus1": 12298,
+ "circuitsInSnapshot": 12298,
+ "circuitsWithInfo": 12298,
+ "circuitsWithOwner": 12298,
+ "circuitsWithNetlist": 12298,
+ "netlistBytesTotal": 18577061,
+ "gateCountTotal": 5010510,
+ "largestProcessorCircuits": 7221,
+ "netlistLimitsApplied": false,
+ "netlistsSkipped": 0,
+ "skipped": [],
+ "failuresCount": 0,
+ "failures": [],
+ "checks": {
+  "processorCountEqualsCpuCount": true,
+  "circuitCountEqualsSumNextIdMinus1": true
+ },
+ "snapshotBytes": 3394947,
+ "runtimeSeconds": 21.7
+}

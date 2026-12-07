@@ -1,0 +1,9 @@
+private/
+pipeline/
+node_modules/
+.env*
+__pycache__/
+*.pyc
+data/raw/
+ref/TAPs/
+council-*.md
